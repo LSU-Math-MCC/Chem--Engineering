@@ -84,11 +84,12 @@
   "controllers": [
     {
       "name": "example_pi_temperature",
-      "params": {}
-    },
-    {
-      "name": "hold_plan",
-      "params": {}
+      "params": {
+        "KC": 1.5,
+        "TAU_I": 150.0,
+        "T_I_MIN": -100.0,
+        "T_I_MAX": 45.0
+      }
     }
   ],
   "measure": {
@@ -96,8 +97,8 @@
     "noise": true,
     "seed": 1,
     "sigma": {
-      "ML": 0.02,
-      "Mw": 0.02,
+      "ML": 0.03,
+      "Mw": 0.03,
       "Mn": 0.02,
       "X_M1": 0.02,
       "X_M3": 0.02,
@@ -111,7 +112,7 @@
       "end": null,
       "target": "flow.M1",
       "mode": "multiply",
-      "value": 3.0
+      "value": 1.25
     },
     {
       "start": 100,
